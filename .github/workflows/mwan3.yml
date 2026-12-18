@@ -1,12 +1,12 @@
-name: AX6000
+name: mwan3
 
 on:
   repository_dispatch:
   workflow_dispatch:
 
 env:
-  REPO_URL: https://github.com/akarin233/immortalwrt-mt798x
-  REPO_BRANCH: openwrt-21.02
+  REPO_URL: https://github.com/chasey-dev/immortalwrt-mt798x-rebase
+  REPO_BRANCH: 25.12
   CONFIG_FILE: .config-mwan3
 
 jobs:
