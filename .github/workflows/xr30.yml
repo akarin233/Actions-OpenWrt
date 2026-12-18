@@ -7,7 +7,7 @@ on:
 env:
   REPO_URL: https://github.com/chasey-dev/immortalwrt-mt798x-rebase
   REPO_BRANCH: 25.12
-  CONFIG_FILE: .config-0326.2512
+  CONFIG_FILE: .config-xr30.2512
 
 jobs:
   build:
