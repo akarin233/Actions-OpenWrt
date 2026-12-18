@@ -1,4 +1,4 @@
-name: AX6000-2512
+name: AX6000
 
 on:
   repository_dispatch:
@@ -7,7 +7,7 @@ on:
 env:
   REPO_URL: https://github.com/chasey-dev/immortalwrt-mt798x-rebase
   REPO_BRANCH: 25.12
-  CONFIG_FILE: .config-2512-ax6000
+  CONFIG_FILE: .config-ax6000
 
 jobs:
   build:
